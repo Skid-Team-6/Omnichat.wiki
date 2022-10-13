@@ -26,7 +26,12 @@ As a rule of thumb, if you are working on a new feature, making an API change, o
 git checkout -b my-branch-name
 ```
 
-And when you're done making changes, merge your changes by switching back to `main` and using `git merge`:
+To launch the Omnichat website locally so you can test your changes, run:
+```
+npm run start-dev
+```
+
+By default, this will start the webserver at `localhost:80`. When you're done making changes, merge your changes by switching back to `main` and using `git merge`:
 ```
 git checkout main
 git merge my-branch-name
