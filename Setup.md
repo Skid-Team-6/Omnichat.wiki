@@ -23,7 +23,7 @@ npm update omni
 
 As a rule of thumb, if you are working on a new feature, making an API change, or doing a large refactoring, you should create a new branch, do your work on that branch, and then merge the changes when you are done. Create a new branch with:
 ```
-git checkout my-branch-name
+git checkout -b my-branch-name
 ```
 
 And when you're done making changes, merge your changes by switching back to `main` and using `git merge`:
