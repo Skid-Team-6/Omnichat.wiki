@@ -1,0 +1,1 @@
+See the [Omni style guide](https://github.com/ApexDevelopment/Omni/wiki/Style-Guide).
