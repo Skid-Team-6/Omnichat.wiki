@@ -26,10 +26,12 @@ As a rule of thumb, if you are working on a new feature, making an API change, o
 git checkout my-branch-name
 ```
 
-And when you're done making changes, merge your changes by switching back to main and using `git merge`:
+And when you're done making changes, merge your changes by switching back to `main` and using `git merge`:
 ```
 git checkout main
 git merge my-branch-name
 ```
+
+If you are making a small bug fix or change, you do not have to create a new branch, you may work directly on `main`.
 
 You can also do all of these steps using VS Code's very good built-in source control. See [this article from Microsoft](https://code.visualstudio.com/docs/sourcecontrol/overview), which includes details about how to resolve merge conflicts.
