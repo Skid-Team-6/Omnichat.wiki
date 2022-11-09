@@ -2,7 +2,7 @@ This is a guide for setting up a development environment for Omnichat.
 
 First, `cd` into a directory where you would like to keep the project. Next, clone the repo with:
 ```
-git clone https://github.com/ApexDevelopment/Omnichat
+git clone https://github.com/Skid-Team-6/Omnichat
 cd Omnichat
 ```
 
@@ -11,7 +11,7 @@ Then, install NPM dependencies:
 npm install
 ```
 
-This will pull down the Omni server from https://github.com/ApexDevelopment/Omni. The preferred editor for working on Omnichat (and Omni) is VS Code. Open VS Code in the current directory:
+This will pull down the Omni server from https://github.com/Skid-Team-6/Omni. The preferred editor for working on Omnichat (and Omni) is VS Code. Open VS Code in the current directory:
 ```
 code .
 ```
